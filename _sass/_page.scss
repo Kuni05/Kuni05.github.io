@@ -77,6 +77,8 @@
   }
 
   .publication {
+    & + .publication { margin-top: 1rem; }
+
     &__title {
       margin: 0 0 0.25rem;
       color: var(--site-heading);
