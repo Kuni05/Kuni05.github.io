@@ -1,36 +1,53 @@
+{% assign is_cn = false %}
+{% if page.lang == 'zh-CN' or page.permalink == '/cn/' %}{% assign is_cn = true %}{% endif %}
+{% assign en_url = '/' %}
+{% assign cn_url = '/cn/' %}
+{% if page.section == 'blog' %}
+  {% if is_cn %}
+    {% assign en_url = page.translation_url | default: '/blog/' %}
+    {% assign cn_url = page.url %}
+  {% else %}
+    {% assign en_url = page.url %}
+    {% assign cn_url = page.translation_url | default: '/cn/blog/' %}
+  {% endif %}
+{% endif %}
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
-        {% if page.permalink == '/cn/' %}{% assign more_label = '更多导航链接' %}{% else %}{% assign more_label = 'More navigation links' %}{% endif %}
+        {% if is_cn %}{% assign more_label = '更多导航链接' %}{% else %}{% assign more_label = 'More navigation links' %}{% endif %}
         <button class="hidden" type="button" aria-label="{{ more_label }}" title="{{ more_label }}" aria-controls="nav-overflow" aria-expanded="false"><i class="fas fa-ellipsis-h" aria-hidden="true"></i></button>
         <ul class="visible-links">
-          {% if page.permalink == '/cn/' %}
-            <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="/cn/#about-me">主页</a></li>
-            <li class="masthead__menu-item"><a href="/cn/#about-me">关于我</a></li>
-            <li class="masthead__menu-item"><a href="/cn/#-news">新闻</a></li>
+          {% if is_cn %}
+            <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="/cn/#about-me"{% if page.section == 'blog' %} target="_self"{% endif %}>主页</a></li>
+            <li class="masthead__menu-item"><a href="/cn/#about-me"{% if page.section == 'blog' %} target="_self"{% endif %}>关于我</a></li>
+            <li class="masthead__menu-item"><a href="/cn/#-news"{% if page.section == 'blog' %} target="_self"{% endif %}>新闻</a></li>
             <li class="masthead__menu-item"><a href="/cn/#-publications" target="_self">论文</a></li>
-            <li class="masthead__menu-item"><a href="/cn/#-honors-and-awards">荣誉与奖励</a></li>
-            <li class="masthead__menu-item"><a href="/cn/#-educations">教育经历</a></li>
-            <li class="masthead__menu-item"><a href="/cn/#-research-experience">科研经历</a></li>
+            <li class="masthead__menu-item"><a href="/cn/#-honors-and-awards"{% if page.section == 'blog' %} target="_self"{% endif %}>荣誉与奖励</a></li>
+            <li class="masthead__menu-item"><a href="/cn/#-educations"{% if page.section == 'blog' %} target="_self"{% endif %}>教育经历</a></li>
+            <li class="masthead__menu-item"><a href="/cn/#-research-experience"{% if page.section == 'blog' %} target="_self"{% endif %}>科研经历</a></li>
           {% else %}
-            <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="#about-me">Homepage</a></li>
+            <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="{% if page.section == 'blog' %}{{ '/' | relative_url }}{% endif %}#about-me"{% if page.section == 'blog' %} target="_self"{% endif %}>Homepage</a></li>
             {% for link in site.data.navigation.main %}
               <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}" target="_self">{{ link.title }}</a></li>
             {% endfor %}
           {% endif %}
 
           <li class="masthead__menu-item">
-          {% if page.permalink == '/cn/' %}
-            <a href="/cn/#competitions">其他</a>
+            <a class="blog-nav-link" href="{% if is_cn %}{{ '/cn/blog/' | relative_url }}{% else %}{{ '/blog/' | relative_url }}{% endif %}" target="_self"{% if page.section == 'blog' %} aria-current="page"{% endif %}>{% if is_cn %}博客{% else %}Blog{% endif %}</a>
+          </li>
+
+          <li class="masthead__menu-item">
+          {% if is_cn %}
+            <a href="/cn/#competitions"{% if page.section == 'blog' %} target="_self"{% endif %}>其他</a>
           {% else %}
-            <a href="#competitions">Other</a>
+            <a href="{% if page.section == 'blog' %}{{ '/' | relative_url }}{% endif %}#competitions"{% if page.section == 'blog' %} target="_self"{% endif %}>Other</a>
           {% endif %}
           </li>
 
           <!-- 新增：CV 选项（样式与其他相同） -->
           <li class="masthead__menu-item">
-            <a href="{% if page.permalink == '/cn/' %}{{ "/files/resume_zh.pdf" | relative_url }}{% else %}{{ "/files/CV.pdf" | relative_url }}{% endif %}">{% if page.permalink == '/cn/' %}简历{% else %}Resume{% endif %}</a>
+            <a href="{% if is_cn %}{{ "/files/resume_zh.pdf" | relative_url }}{% else %}{{ "/files/CV.pdf" | relative_url }}{% endif %}">{% if is_cn %}简历{% else %}Resume{% endif %}</a>
           </li>
 
         </ul>
@@ -38,16 +55,16 @@
       </nav>
       <div class="masthead__meta">
         <button id="theme-toggle" class="theme-toggle" type="button" hidden
-          aria-label="{% if page.permalink == '/cn/' %}深色模式{% else %}Dark mode{% endif %}" aria-pressed="false">
+          aria-label="{% if is_cn %}深色模式{% else %}Dark mode{% endif %}" aria-pressed="false">
           <i class="fas fa-moon" aria-hidden="true"></i>
         </button>
-        {% if page.permalink == '/cn/' %}
-          <a href="{{ '/' | relative_url }}" hreflang="en" target="_self">英</a><span class="masthead__meta-separator">/</span><a class="is-current" href="{{ '/cn/' | relative_url }}" hreflang="zh-CN" aria-current="page" target="_self">中</a>
+        {% if is_cn %}
+          <a href="{{ en_url | relative_url }}" hreflang="en" target="_self">英</a><span class="masthead__meta-separator">/</span><a class="is-current" href="{{ cn_url | relative_url }}" hreflang="zh-CN" aria-current="page" target="_self">中</a>
         {% else %}
-          <a class="is-current" href="{{ '/' | relative_url }}" hreflang="en" aria-current="page" target="_self">EN</a><span class="masthead__meta-separator">/</span><a href="{{ '/cn/' | relative_url }}" hreflang="zh-CN" target="_self">CN</a>
+          <a class="is-current" href="{{ en_url | relative_url }}" hreflang="en" aria-current="page" target="_self">EN</a><span class="masthead__meta-separator">/</span><a href="{{ cn_url | relative_url }}" hreflang="zh-CN" target="_self">CN</a>
         {% endif %}
         <span class="masthead__meta-divider">|</span>
-        <span class="masthead__updated">{% if page.permalink == '/cn/' %}更新：{% else %}Updated: {% endif %}{{ site.time | date: "%Y-%m-%d" }}</span>
+        <span class="masthead__updated">{% if is_cn %}更新：{% else %}Updated: {% endif %}{{ site.time | date: "%Y-%m-%d" }}</span>
       </div>
     </div>
   </div>

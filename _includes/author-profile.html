@@ -2,7 +2,7 @@
   {% assign author = site.data.authors[page.author] %}{% else %}{% assign author = site.author %}
 {% endif %}
 {% assign is_cn = false %}
-{% if page.permalink == '/cn/' %}
+{% if page.lang == 'zh-CN' or page.permalink == '/cn/' %}
   {% assign is_cn = true %}
 {% endif %}
 

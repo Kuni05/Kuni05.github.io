@@ -1,0 +1,19 @@
+---
+layout: default
+---
+
+{% if page.lang == 'zh-CN' %}{% assign blog_url = '/cn/blog/' %}{% else %}{% assign blog_url = '/blog/' %}{% endif %}
+<div class="blog-post">
+  <nav class="blog-breadcrumb" aria-label="{% if page.lang == 'zh-CN' %}当前位置{% else %}Breadcrumb{% endif %}">
+    <a href="{{ blog_url | relative_url }}" target="_self">{% if page.lang == 'zh-CN' %}博客{% else %}Blog{% endif %}</a>
+  </nav>
+  <header>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="blog-post__meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y.%m.%d" }}</time></p>
+    {% if page.tags.size > 0 %}<ul class="blog-tags" aria-label="{% if page.lang == 'zh-CN' %}标签{% else %}Tags{% endif %}">{% for tag in page.tags %}<li>{{ tag | escape }}</li>{% endfor %}</ul>{% endif %}
+  </header>
+  <div class="blog-post__body">
+    {{ content }}
+  </div>
+  <footer class="blog-post__footer"><a href="{{ blog_url | relative_url }}" target="_self">{% if page.lang == 'zh-CN' %}全部文章{% else %}All posts{% endif %}</a></footer>
+</div>

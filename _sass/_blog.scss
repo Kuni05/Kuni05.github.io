@@ -1,0 +1,70 @@
+.greedy-nav .blog-nav-link[aria-current="page"] {
+  color: var(--site-link);
+  &:before { transform: scaleX(1); }
+}
+
+.page__content {
+  .blog-index, .blog-post { min-width: 0; }
+
+  .blog-empty {
+    margin-top: 1.5rem;
+    color: var(--site-muted);
+  }
+
+  .blog-post-list { margin: 0; padding: 0; list-style: none; }
+
+  .blog-entry {
+    display: grid;
+    grid-template-columns: 6.5rem minmax(0, 1fr);
+    gap: 0.25rem 1.25rem;
+    margin: 0;
+    padding: 1.25rem 0;
+    border-bottom: 1px solid var(--site-line);
+
+    time { color: var(--site-muted); font-size: 0.94rem; white-space: nowrap; }
+    h2 { margin: 0 0 0.4rem; font-size: 1.1rem; line-height: 1.45; }
+    h2 a { color: var(--site-heading); text-decoration: none; }
+    h2 a:hover, h2 a:focus-visible { color: var(--site-link); text-decoration: underline; }
+    p { margin: 0 0 0.5rem; }
+  }
+
+  .blog-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    color: var(--site-muted);
+    font-size: 0.94rem;
+    li { margin: 0; }
+  }
+
+  .blog-post {
+    max-width: 48rem;
+    overflow-wrap: anywhere;
+    h1 { line-height: 1.4; }
+  }
+
+  .blog-breadcrumb, .blog-post__meta { color: var(--site-muted); font-size: 0.94rem; }
+  .blog-post__body { margin-top: 1.75rem; line-height: 1.75; }
+  .blog-post__footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--site-line); }
+
+  .blog-post {
+    code { font-size: 0.94rem; color: var(--site-text); background: var(--site-surface); }
+    div.highlighter-rouge, figure.highlight {
+      background: var(--site-surface);
+      border-color: var(--site-line);
+      box-shadow: none;
+      &:before { display: none; }
+    }
+    .highlight, .highlight pre, .highlight code { font-size: 0.94rem; line-height: 1.65; color: var(--site-text); }
+    .highlight span { color: inherit; }
+    .highlight [class^="k"], .highlight .nb, .highlight .nf { color: var(--site-link); }
+    .highlight .c, .highlight .c1, .highlight .cm { color: var(--site-muted); font-style: italic; }
+  }
+
+  @media (max-width: 600px) {
+    .blog-entry { grid-template-columns: minmax(0, 1fr); }
+  }
+}

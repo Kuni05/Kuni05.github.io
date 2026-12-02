@@ -133,6 +133,24 @@ defaults:
       layout: default
       author_profile: true
 
+  # Blog posts; Chinese posts live under _posts/cn/.
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: blog-post
+      author_profile: true
+      section: blog
+      lang: en
+      permalink: /blog/:title/
+
+  - scope:
+      path: "_posts/cn"
+      type: posts
+    values:
+      lang: zh-CN
+      permalink: /cn/blog/:title/
+
 
 # Sass/SCSS
 sass:

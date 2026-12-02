@@ -8,7 +8,7 @@
   {% assign canonical_url = page.url | replace: "index.html", "" | prepend: site.url %}
 {% endif %}
 
-{% if page.permalink == '/cn/' %}
+{% if page.lang == 'zh-CN' or page.permalink == '/cn/' %}
   {% assign page_site_title = "左嘉宇（Ryan）" %}
   {% assign page_title_suffix = "主页" %}
 {% else %}
@@ -16,7 +16,8 @@
   {% assign page_title_suffix = "Homepage" %}
 {% endif %}
 
-<title>{{ page_site_title }} - {{ page_title_suffix }}</title>
+{% if page.title and page.title != empty %}{% assign page_title_suffix = page.title %}{% endif %}
+<title>{{ page_site_title }} - {{ page_title_suffix | escape }}</title>
 
 {% assign seo_description = page.description | default: page.excerpt | default: site.description %}
 {% if seo_description %}
@@ -37,16 +38,16 @@
   {% assign seo_author_twitter = seo_author_twitter | replace: "@", "" %}
 {% endif %}
 
-<meta property="og:locale" content="{% if page.permalink == '/cn/' %}zh_CN{% else %}en{% endif %}">
+<meta property="og:locale" content="{% if page.lang == 'zh-CN' or page.permalink == '/cn/' %}zh_CN{% else %}en{% endif %}">
 <meta property="og:site_name" content="{{ page_site_title }}">
-<meta property="og:title" content="{{ page_site_title }}">
+<meta property="og:title" content="{{ page.title | default: page_site_title | escape }}">
 
 {% if seo_url %}
   <link rel="canonical" href="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
   <meta property="og:url" content="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
 {% endif %}
 
-{% if page.excerpt %}
+{% if page.excerpt or page.section == 'blog' %}
   <meta property="og:description" content="{{ seo_description }}">
 {% endif %}
 
