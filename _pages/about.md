@@ -34,14 +34,7 @@ My research interest includes neural machine translation and computer vision. I 
 
 # 🎖 Honors and Awards
 <div class="honors-list">
-  <details class="honor-details">
-    <summary><span class="honor-line"><span class="honor-date">2026.12</span>, <strong>Kaggle Competitions Expert</strong></span></summary>
-    <div class="honor-content">
-      <ul>
-        <li>Earned two bronze medals (<a href="https://www.kaggle.com/kuni05/competitions">Kaggle competition history</a>)</li>
-      </ul>
-    </div>
-  </details>
+  <div class="honor-line"><span class="honor-date">2026.12</span>, <a href="https://www.kaggle.com/kuni05/competitions"><strong>Kaggle Competitions Expert</strong></a></div>
 
   <details class="honor-details">
     <summary><span class="honor-line"><span class="honor-date">2026.05</span>, <strong>College Students' Innovative Entrepreneurial Training Plan Program</strong></span></summary>

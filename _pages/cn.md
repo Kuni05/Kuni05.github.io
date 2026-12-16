@@ -22,14 +22,7 @@ author_profile: true
 # 🎖 荣誉与奖励
 
 <div class="honors-list">
-  <details class="honor-details">
-    <summary><span class="honor-line"><span class="honor-date">2026.12</span>, <strong>Kaggle Competitions Expert</strong><span class="honor-note">（竞赛专家）</span></span></summary>
-    <div class="honor-content">
-      <ul>
-        <li>获得两枚铜牌<span class="text-nowrap">（<a href="https://www.kaggle.com/kuni05/competitions">Kaggle 竞赛记录</a>）</span></li>
-      </ul>
-    </div>
-  </details>
+  <div class="honor-line"><span class="honor-date">2026.12</span>, <a href="https://www.kaggle.com/kuni05/competitions"><strong>Kaggle Competitions Expert</strong></a><span class="honor-note">（竞赛专家）</span></div>
 
   <details class="honor-details">
     <summary><span class="honor-line"><span class="honor-date">2026.05</span>, <strong>大学生创新创业训练计划项目</strong></span></summary>
