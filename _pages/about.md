@@ -35,6 +35,15 @@ My research interest includes neural machine translation and computer vision. I 
 # 🎖 Honors and Awards
 <div class="honors-list">
   <details class="honor-details">
+    <summary><span class="honor-line"><span class="honor-date">2026.12</span>, <strong>Kaggle Competitions Expert</strong></span></summary>
+    <div class="honor-content">
+      <ul>
+        <li>Earned two bronze medals (<a href="https://www.kaggle.com/kuni05/competitions">Kaggle competition history</a>)</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="honor-details">
     <summary><span class="honor-line"><span class="honor-date">2026.05</span>, <strong>College Students' Innovative Entrepreneurial Training Plan Program</strong></span></summary>
     <div class="honor-content">
       <ul>
@@ -153,9 +162,8 @@ My research interest includes neural machine translation and computer vision. I 
 <details class="competition-details">
 <summary><strong>Data Science &amp; Machine Learning</strong></summary>
 <div class="competition-content">
-  <p><a href="https://www.kaggle.com/kuni05/competitions"><strong>Kaggle Competitions Expert</strong></a> <small class="text-nowrap">(pending confirmation)</small></p>
   <ul>
-    <li><em>2026.12.14</em>, <strong>Bronze Medal</strong> (provisional, 434th of 7,424), <a href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra"><strong>Enveda CASMI 2026 - Molecule ID From Mass Spectra</strong></a>, Kaggle.
+    <li><em>2026.12.14</em>, <strong>Bronze Medal</strong> (434th of 7,424), <a href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra"><strong>Enveda CASMI 2026 - Molecule ID From Mass Spectra</strong></a>, Kaggle.
       <ul>
         <li>Role: <strong>Solo Participant</strong>. Task: <em>Predict the 2D structures of small molecules from LC-MS/MS spectra</em>.</li>
       </ul>

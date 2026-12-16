@@ -23,6 +23,15 @@ author_profile: true
 
 <div class="honors-list">
   <details class="honor-details">
+    <summary><span class="honor-line"><span class="honor-date">2026.12</span>, <strong>Kaggle Competitions Expert</strong><span class="honor-note">（竞赛专家）</span></span></summary>
+    <div class="honor-content">
+      <ul>
+        <li>获得两枚铜牌<span class="text-nowrap">（<a href="https://www.kaggle.com/kuni05/competitions">Kaggle 竞赛记录</a>）</span></li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="honor-details">
     <summary><span class="honor-line"><span class="honor-date">2026.05</span>, <strong>大学生创新创业训练计划项目</strong></span></summary>
     <div class="honor-content">
       <ul>
@@ -143,9 +152,8 @@ author_profile: true
 <details class="competition-details">
   <summary><strong>数据科学与机器学习</strong></summary>
   <div class="competition-content">
-    <p><a href="https://www.kaggle.com/kuni05/competitions"><strong>Kaggle Competitions Expert</strong></a><small class="text-nowrap">（待官方确认）</small></p>
     <ul>
-      <li><em>2026.12.14</em>，<strong>铜牌</strong>（暂定，排名 434/7,424），<a href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra"><strong>Enveda CASMI 2026 - Molecule ID From Mass Spectra</strong></a>，Kaggle
+      <li><em>2026.12.14</em>，<strong>铜牌</strong>（排名 434/7,424），<a href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra"><strong>Enveda CASMI 2026 - Molecule ID From Mass Spectra</strong></a>，Kaggle
         <ul>
           <li>角色：<strong>个人参赛</strong>。赛题描述：<em>根据液相色谱串联质谱（LC-MS/MS）数据预测小分子的二维结构</em></li>
         </ul>
