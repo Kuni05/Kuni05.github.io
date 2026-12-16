@@ -143,8 +143,14 @@ author_profile: true
 <details class="competition-details">
   <summary><strong>数据科学与机器学习</strong></summary>
   <div class="competition-content">
+    <p><a href="https://www.kaggle.com/kuni05/competitions"><strong>Kaggle Competitions Expert</strong></a><small class="text-nowrap">（待官方确认）</small></p>
     <ul>
-      <li><em>2026.07.16</em>，<strong>铜牌</strong>（排名 193/3,061），<a href="https://www.kaggle.com/competitions/neurogolf-2026"><strong>The 2026 NeuroGolf Championship</strong></a>，Kaggle
+      <li><em>2026.12.14</em>，<strong>铜牌</strong>（暂定，排名 434/7,424），<a href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra"><strong>Enveda CASMI 2026 - Molecule ID From Mass Spectra</strong></a>，Kaggle
+        <ul>
+          <li>角色：<strong>个人参赛</strong>。赛题描述：<em>根据液相色谱串联质谱（LC-MS/MS）数据预测小分子的二维结构</em></li>
+        </ul>
+      </li>
+      <li><em>2026.07.16</em>，<strong>铜牌</strong>（排名 178/2,963），<a href="https://www.kaggle.com/competitions/neurogolf-2026"><strong>The 2026 NeuroGolf Championship</strong></a>，Kaggle
         <ul>
           <li>角色：<strong>个人参赛</strong>。赛题描述：<em>设计最小神经网络以解决 ARC-AGI 图像变换任务</em></li>
         </ul>

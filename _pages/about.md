@@ -153,8 +153,14 @@ My research interest includes neural machine translation and computer vision. I 
 <details class="competition-details">
 <summary><strong>Data Science &amp; Machine Learning</strong></summary>
 <div class="competition-content">
+  <p><a href="https://www.kaggle.com/kuni05/competitions"><strong>Kaggle Competitions Expert</strong></a> <small class="text-nowrap">(pending confirmation)</small></p>
   <ul>
-    <li><em>2026.07.16</em>, <strong>Bronze Medal</strong> (193rd of 3,061), <a href="https://www.kaggle.com/competitions/neurogolf-2026"><strong>The 2026 NeuroGolf Championship</strong></a>, Kaggle.
+    <li><em>2026.12.14</em>, <strong>Bronze Medal</strong> (provisional, 434th of 7,424), <a href="https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra"><strong>Enveda CASMI 2026 - Molecule ID From Mass Spectra</strong></a>, Kaggle.
+      <ul>
+        <li>Role: <strong>Solo Participant</strong>. Task: <em>Predict the 2D structures of small molecules from LC-MS/MS spectra</em>.</li>
+      </ul>
+    </li>
+    <li><em>2026.07.16</em>, <strong>Bronze Medal</strong> (178th of 2,963), <a href="https://www.kaggle.com/competitions/neurogolf-2026"><strong>The 2026 NeuroGolf Championship</strong></a>, Kaggle.
       <ul>
         <li>Role: <strong>Solo Participant</strong>. Task: <em>Design the smallest neural networks to solve ARC-AGI image transformations</em>.</li>
       </ul>
